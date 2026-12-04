@@ -18,6 +18,8 @@ brew install cmdrvl/tap/vacuum
 
 </div>
 
+> **Try the interactive browser simulator:** Step through `vacuum`'s local CLI rules offline at **[cmdrvl.com/tools/vacuum/](https://cmdrvl.com/tools/vacuum/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
+
 ---
 
 You receive a data delivery. 47 files in a directory — CSVs, Excel workbooks, PDFs, a stray `.tmp` someone forgot to delete. Before you can hash them, fingerprint them, or lock them down, you need the answer to the simplest question in data: *what's actually there?*
@@ -571,6 +573,19 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
 ```
+
+---
+
+## Part of the CMD+RVL Open-Source Suite
+
+- **Interactive browser simulator: [cmdrvl.com/tools/vacuum/](https://cmdrvl.com/tools/vacuum/)**
+- **hashbytes (`hash`)** ([demo](https://cmdrvl.com/tools/hash/) · [GitHub](https://github.com/cmdrvl/hash)) — compute constant-memory parallel SHA-256 / BLAKE3 digests over manifests (`hashbytes`)
+- **`fingerprint`** ([demo](https://cmdrvl.com/tools/fingerprint/) · [GitHub](https://github.com/cmdrvl/fingerprint)) — classify incoming files deterministically against versioned structural templates
+- **`lock`** ([demo](https://cmdrvl.com/tools/lock/) · [GitHub](https://github.com/cmdrvl/lock)) — pin artifact hashes, fingerprints, and tool versions into a self-hashed lockfile
+- **`pack`** ([demo](https://cmdrvl.com/tools/pack/) · [GitHub](https://github.com/cmdrvl/pack)) — seal locks, reports, and profiles into an offline-verifiable evidence pack
+- **`veil`** ([simulator](https://cmdrvl.com/tools/veil/) · [GitHub](https://github.com/cmdrvl/veil)) — block direct agent reads of sensitive local files via Claude Code hooks
+
+Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
 
 ---
 
