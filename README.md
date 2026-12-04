@@ -18,7 +18,7 @@ brew install cmdrvl/tap/vacuum
 
 </div>
 
-> **Try the interactive browser simulator:** Step through `vacuum`'s local CLI rules offline at **[cmdrvl.com/tools/vacuum/](https://cmdrvl.com/tools/vacuum/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
+> **Try the interactive browser simulator:** Step through `vacuum`'s local CLI rules offline at **[cmdrvl.com/tools/vacuum/](https://cmdrvl.com/tools/vacuum/)** (zero uploads; runs as a browser simulator of the native CLI) · Browse all 17 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)**.
 
 ---
 
@@ -585,8 +585,10 @@ cargo test
 - **`pack`** ([demo](https://cmdrvl.com/tools/pack/) · [GitHub](https://github.com/cmdrvl/pack)) — seal locks, reports, and profiles into an offline-verifiable evidence pack
 - **`veil`** ([simulator](https://cmdrvl.com/tools/veil/) · [GitHub](https://github.com/cmdrvl/veil)) — block direct agent reads of sensitive local files via Claude Code hooks
 
-Browse all 15 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
+**Pairing with hosted data & MCPs:** `vacuum` inventories local folders and S3 prefixes. When workflows also trace upstream publisher ingestion and warehouse tables, pair it with [**Evidence MCP**](https://cmdrvl.com/tools/evidence/) (keyed lineage and ingestion receipts) and [**Reveal MCP**](https://cmdrvl.com/tools/reveal/) (keyed dataset catalog).
+
+Browse all 17 interactive CLI demos at **[cmdrvl.com/tools/](https://cmdrvl.com/tools/)** or inspect the full open-source suite at **[github.com/cmdrvl](https://github.com/cmdrvl)**.
 
 ---
 
-*`vacuum` is part of the open-source toolchain from the [CMD+RVL](https://cmdrvl.com) lineage and AI enablement practice. MIT-licensed. Contributions welcome from any practice or stack.*
+*`vacuum` is part of the open-source toolchain from [CMD+RVL](https://cmdrvl.com) ([CLI demos](https://cmdrvl.com/tools/) · [MCP servers](https://cmdrvl.com/mcp-servers/) · [workshops & engagements](https://cmdrvl.com/packages/)). MIT-licensed. Contributions welcome from any practice or stack.*
